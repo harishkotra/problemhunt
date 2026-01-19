@@ -23,6 +23,15 @@ Inspired by [this tweet on X](https://x.com/benln/status/2012918294378844351?s=2
 - **Deployment**: [Vercel](https://vercel.com/)
 - **Analytics**: [Vercel Analytics](https://vercel.com/analytics)
 
+### Screenshots
+
+<img width="1698" height="968" alt="image" src="https://github.com/user-attachments/assets/2a2d74be-fc8a-420e-915a-92c39a5b50bb" />
+<img width="1698" height="968" alt="image" src="https://github.com/user-attachments/assets/633b391d-beb7-4a18-8fcd-0e3ff701f256" />
+<img width="1698" height="968" alt="image" src="https://github.com/user-attachments/assets/1b5b47d7-2215-4bc7-8da1-7f4dcdc4448c" />
+<img width="1698" height="1013" alt="image" src="https://github.com/user-attachments/assets/a67db0be-8a76-40c2-9a7b-5f2ba02f3957" />
+<img width="1698" height="995" alt="image" src="https://github.com/user-attachments/assets/30731024-40c7-4df6-bc6f-3e06071340c3" />
+
+
 ## Getting Started
 
 ### Prerequisites
